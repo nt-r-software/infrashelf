@@ -1,6 +1,6 @@
 # InfraShelf 0.1
 
-A private catalog of reusable infrastructure for deploying applications: Terraform modules for AWS, one Ansible role, and a small read-only web viewer.
+A catalog of reusable infrastructure for deploying applications: Terraform modules for AWS, one Ansible role, and a small read-only web viewer.
 
 > Everything here is a **simulated plan**. Nothing has been applied to AWS, and the `dev` and `prod` profiles use fictional values.
 
