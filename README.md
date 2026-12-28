@@ -82,3 +82,7 @@ The UI has no authentication. Keep it bound to localhost.
 - The mock provider checks configuration shape, not what AWS would accept.
 - The service role covers containers without an init system; there is no systemd unit.
 - `.terraform.lock.hcl` is not committed. Generate and commit it with `terraform providers lock` for your platforms before real use.
+
+## License
+
+[MIT](LICENSE)
