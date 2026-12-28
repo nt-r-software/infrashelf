@@ -39,6 +39,26 @@
       </div>
       <div class="scroll"><table id="diff"></table></div>
     </section>
+    <section aria-labelledby="how-it-works">
+      <h2 id="how-it-works">How it works &amp; design decisions</h2>
+      <p class="muted">The catalog illustrates how a reusable infrastructure definition becomes a reviewed plan, not a deployed system.</p>
+      <h3>From intent to evidence</h3>
+      <div class="grid">
+        <div class="card"><strong>1 · Profile</strong><span>Typed dev/prod inputs configure the same reusable modules.</span></div>
+        <div class="card"><strong>2 · Terraform</strong><span>Mock-provider tests check topology, IAM and encryption without contacting AWS.</span></div>
+        <div class="card"><strong>3 · Ansible</strong><span>A disposable container checks configuration, handlers and repeatable execution.</span></div>
+        <div class="card"><strong>4 · Evidence</strong><span>The viewer reads static results. It cannot execute Terraform or Ansible.</span></div>
+      </div>
+      <h3>Why these choices?</h3>
+      <div class="grid">
+        <div class="card"><strong>Terraform + Ansible</strong><span>Terraform describes resources and dependencies; Ansible configures machines. Two tools mean a handoff, which this demo intentionally leaves out.</span></div>
+        <div class="card"><strong>Small modules + var-files</strong><span>Network, IAM, storage and compute can be reviewed independently. Compared with per-environment copies, a single stack reduces drift.</span></div>
+        <div class="card"><strong>Private subnets</strong><span>Dev uses an S3 endpoint without NAT to limit egress and planned cost. Prod adds per-zone NAT for outbound HTTPS, trading more access and cost for resilience.</span></div>
+        <div class="card"><strong>Static test evidence</strong><span>A read-only UI avoids a command-execution surface. An alternative is a live provisioning portal, which requires authorization, isolation and audited execution.</span></div>
+      </div>
+      <h3>Limits and next steps</h3>
+      <p>Mock tests cannot prove AWS quotas or IAM behavior. Before a real deployment, add isolated remote state, a load balancer, cost controls and a secure handoff to machine configuration. ECS or EKS is a separate architecture decision, not a requirement for this demo.</p>
+    </section>
     <section>
       <h2>Test evidence</h2>
       <p class="muted" id="provenance"></p>
