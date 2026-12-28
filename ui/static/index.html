@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>InfraShelf — simulated plan</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>InfraShelf <small>0.1</small></h1>
+      <p>Private catalog of reusable application infrastructure</p>
+    </div>
+    <span class="badge">SIMULATED PLAN · nothing is deployed</span>
+  </header>
+  <main>
+    <section>
+      <div class="row">
+        <h2>Planned architecture</h2>
+        <label>Profile
+          <select id="profile">
+            <option value="dev">dev (fictional)</option>
+            <option value="prod">prod (fictional)</option>
+          </select>
+        </label>
+      </div>
+      <p class="muted" id="summary"></p>
+      <div id="diagram"></div>
+      <details>
+        <summary>All planned resources</summary>
+        <ul id="resources"></ul>
+      </details>
+    </section>
+    <section>
+      <div class="row">
+        <h2>Configuration diff</h2>
+        <label><input type="checkbox" id="only-changed" checked> Only differences</label>
+      </div>
+      <div class="scroll"><table id="diff"></table></div>
+    </section>
+    <section>
+      <h2>Test evidence</h2>
+      <p class="muted" id="provenance"></p>
+      <h3>terraform test (mock provider)</h3>
+      <ul id="tests" class="evidence"></ul>
+      <h3>Ansible in a throwaway container</h3>
+      <div class="scroll"><table id="ansible"></table></div>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+---
+- name: Configure the demo application inside an ephemeral container
+  hosts: localhost
+  gather_facts: false
+
+  pre_tasks:
+    - name: Look for a container marker
+      ansible.builtin.stat:
+        path: "{{ item }}"
+      loop: [/.dockerenv, /run/.containerenv]
+      register: container_markers
+
+    - name: Refuse to configure anything that is not a container
+      ansible.builtin.assert:
+        that: container_markers.results | selectattr('stat.exists') | list | length > 0
+        fail_msg: This playbook creates users and processes. Run it with scripts/test-ansible.sh.
+
+    - name: Load the environment profile
+      ansible.builtin.include_vars: "vars/{{ app_environment | default('dev') }}.yml"
+
+  roles:
+    - configure-app

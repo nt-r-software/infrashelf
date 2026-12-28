@@ -1,0 +1,4 @@
+---
+configure_app_environment: prod
+configure_app_port: 8080
+configure_app_log_level: warning

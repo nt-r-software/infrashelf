@@ -1,0 +1,5 @@
+---
+- name: Restart demo service
+  ansible.builtin.command: /usr/local/bin/demoappctl {{ item }}
+  loop: [stop, start]
+  changed_when: true

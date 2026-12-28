@@ -1,0 +1,7 @@
+---
+configure_app_user: demoapp
+configure_app_dir: /opt/demoapp
+configure_app_config_dir: /etc/demoapp
+configure_app_environment: dev
+configure_app_port: 8080
+configure_app_log_level: info

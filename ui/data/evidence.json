@@ -1,0 +1,638 @@
+{
+ "simulated": true,
+ "generated_at": "2026-12-28 16:48 UTC",
+ "versions": {
+  "terraform": "1.17.3"
+ },
+ "plans": {
+  "dev": [
+   {
+    "address": "module.app_iam.aws_iam_instance_profile.app",
+    "type": "aws_iam_instance_profile",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.app_iam.aws_iam_role.app",
+    "type": "aws_iam_role",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.app_iam.aws_iam_role_policy.app",
+    "type": "aws_iam_role_policy",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.bucket.aws_kms_key.this",
+    "type": "aws_kms_key",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.bucket.aws_s3_bucket.this",
+    "type": "aws_s3_bucket",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.bucket.aws_s3_bucket_lifecycle_configuration.this",
+    "type": "aws_s3_bucket_lifecycle_configuration",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.bucket.aws_s3_bucket_ownership_controls.this",
+    "type": "aws_s3_bucket_ownership_controls",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.bucket.aws_s3_bucket_policy.this",
+    "type": "aws_s3_bucket_policy",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.bucket.aws_s3_bucket_public_access_block.this",
+    "type": "aws_s3_bucket_public_access_block",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.bucket.aws_s3_bucket_server_side_encryption_configuration.this",
+    "type": "aws_s3_bucket_server_side_encryption_configuration",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.bucket.aws_s3_bucket_versioning.this",
+    "type": "aws_s3_bucket_versioning",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.ec2_profile.aws_launch_template.app",
+    "type": "aws_launch_template",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_default_security_group.deny_all",
+    "type": "aws_default_security_group",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_internet_gateway.this",
+    "type": "aws_internet_gateway",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_route.internet",
+    "type": "aws_route",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_route_table.private[\"us-east-1a\"]",
+    "type": "aws_route_table",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_route_table.private[\"us-east-1b\"]",
+    "type": "aws_route_table",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_route_table.public",
+    "type": "aws_route_table",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_route_table_association.private[\"us-east-1a\"]",
+    "type": "aws_route_table_association",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_route_table_association.private[\"us-east-1b\"]",
+    "type": "aws_route_table_association",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_route_table_association.public[\"us-east-1a\"]",
+    "type": "aws_route_table_association",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_route_table_association.public[\"us-east-1b\"]",
+    "type": "aws_route_table_association",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_subnet.private[\"us-east-1a\"]",
+    "type": "aws_subnet",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_subnet.private[\"us-east-1b\"]",
+    "type": "aws_subnet",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_subnet.public[\"us-east-1a\"]",
+    "type": "aws_subnet",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_subnet.public[\"us-east-1b\"]",
+    "type": "aws_subnet",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_vpc.this",
+    "type": "aws_vpc",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_vpc_endpoint.s3",
+    "type": "aws_vpc_endpoint",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.security_groups.aws_security_group.app",
+    "type": "aws_security_group",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.security_groups.aws_security_group.edge",
+    "type": "aws_security_group",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.security_groups.aws_vpc_security_group_egress_rule.app_to_s3",
+    "type": "aws_vpc_security_group_egress_rule",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.security_groups.aws_vpc_security_group_egress_rule.edge_to_app",
+    "type": "aws_vpc_security_group_egress_rule",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.security_groups.aws_vpc_security_group_ingress_rule.app_from_edge",
+    "type": "aws_vpc_security_group_ingress_rule",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.security_groups.aws_vpc_security_group_ingress_rule.edge_https[\"198.51.100.0/24\"]",
+    "type": "aws_vpc_security_group_ingress_rule",
+    "actions": [
+     "create"
+    ]
+   }
+  ],
+  "prod": [
+   {
+    "address": "module.app_iam.aws_iam_instance_profile.app",
+    "type": "aws_iam_instance_profile",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.app_iam.aws_iam_role.app",
+    "type": "aws_iam_role",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.app_iam.aws_iam_role_policy.app",
+    "type": "aws_iam_role_policy",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.bucket.aws_kms_key.this",
+    "type": "aws_kms_key",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.bucket.aws_s3_bucket.this",
+    "type": "aws_s3_bucket",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.bucket.aws_s3_bucket_lifecycle_configuration.this",
+    "type": "aws_s3_bucket_lifecycle_configuration",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.bucket.aws_s3_bucket_ownership_controls.this",
+    "type": "aws_s3_bucket_ownership_controls",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.bucket.aws_s3_bucket_policy.this",
+    "type": "aws_s3_bucket_policy",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.bucket.aws_s3_bucket_public_access_block.this",
+    "type": "aws_s3_bucket_public_access_block",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.bucket.aws_s3_bucket_server_side_encryption_configuration.this",
+    "type": "aws_s3_bucket_server_side_encryption_configuration",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.bucket.aws_s3_bucket_versioning.this",
+    "type": "aws_s3_bucket_versioning",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.ec2_profile.aws_launch_template.app",
+    "type": "aws_launch_template",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_default_security_group.deny_all",
+    "type": "aws_default_security_group",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_eip.nat[\"us-east-1a\"]",
+    "type": "aws_eip",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_eip.nat[\"us-east-1b\"]",
+    "type": "aws_eip",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_internet_gateway.this",
+    "type": "aws_internet_gateway",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_nat_gateway.this[\"us-east-1a\"]",
+    "type": "aws_nat_gateway",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_nat_gateway.this[\"us-east-1b\"]",
+    "type": "aws_nat_gateway",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_route.internet",
+    "type": "aws_route",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_route.nat[\"us-east-1a\"]",
+    "type": "aws_route",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_route.nat[\"us-east-1b\"]",
+    "type": "aws_route",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_route_table.private[\"us-east-1a\"]",
+    "type": "aws_route_table",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_route_table.private[\"us-east-1b\"]",
+    "type": "aws_route_table",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_route_table.public",
+    "type": "aws_route_table",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_route_table_association.private[\"us-east-1a\"]",
+    "type": "aws_route_table_association",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_route_table_association.private[\"us-east-1b\"]",
+    "type": "aws_route_table_association",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_route_table_association.public[\"us-east-1a\"]",
+    "type": "aws_route_table_association",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_route_table_association.public[\"us-east-1b\"]",
+    "type": "aws_route_table_association",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_subnet.private[\"us-east-1a\"]",
+    "type": "aws_subnet",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_subnet.private[\"us-east-1b\"]",
+    "type": "aws_subnet",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_subnet.public[\"us-east-1a\"]",
+    "type": "aws_subnet",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_subnet.public[\"us-east-1b\"]",
+    "type": "aws_subnet",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_vpc.this",
+    "type": "aws_vpc",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.network.aws_vpc_endpoint.s3",
+    "type": "aws_vpc_endpoint",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.security_groups.aws_security_group.app",
+    "type": "aws_security_group",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.security_groups.aws_security_group.edge",
+    "type": "aws_security_group",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.security_groups.aws_vpc_security_group_egress_rule.app_to_internet[0]",
+    "type": "aws_vpc_security_group_egress_rule",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.security_groups.aws_vpc_security_group_egress_rule.app_to_s3",
+    "type": "aws_vpc_security_group_egress_rule",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.security_groups.aws_vpc_security_group_egress_rule.edge_to_app",
+    "type": "aws_vpc_security_group_egress_rule",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.security_groups.aws_vpc_security_group_ingress_rule.app_from_edge",
+    "type": "aws_vpc_security_group_ingress_rule",
+    "actions": [
+     "create"
+    ]
+   },
+   {
+    "address": "module.security_groups.aws_vpc_security_group_ingress_rule.edge_https[\"203.0.113.0/24\"]",
+    "type": "aws_vpc_security_group_ingress_rule",
+    "actions": [
+     "create"
+    ]
+   }
+  ]
+ },
+ "terraform_tests": [
+  {
+   "file": "tests/dev.tftest.hcl",
+   "run": "dev_private_and_low_cost",
+   "status": "pass"
+  },
+  {
+   "file": "tests/dev.tftest.hcl",
+   "run": "network_has_no_nat",
+   "status": "pass"
+  },
+  {
+   "file": "tests/dev.tftest.hcl",
+   "run": "app_reaches_only_s3",
+   "status": "pass"
+  },
+  {
+   "file": "tests/dev.tftest.hcl",
+   "run": "bucket_is_encrypted_and_private",
+   "status": "pass"
+  },
+  {
+   "file": "tests/dev.tftest.hcl",
+   "run": "iam_is_least_privilege",
+   "status": "pass"
+  },
+  {
+   "file": "tests/dev.tftest.hcl",
+   "run": "launch_template_is_hardened",
+   "status": "pass"
+  },
+  {
+   "file": "tests/prod.tftest.hcl",
+   "run": "prod_profile_loads",
+   "status": "pass"
+  },
+  {
+   "file": "tests/prod.tftest.hcl",
+   "run": "one_nat_per_az",
+   "status": "pass"
+  },
+  {
+   "file": "tests/prod.tftest.hcl",
+   "run": "prod_retention",
+   "status": "pass"
+  },
+  {
+   "file": "tests/guards.tftest.hcl",
+   "run": "rejects_world_ingress",
+   "status": "pass"
+  },
+  {
+   "file": "tests/guards.tftest.hcl",
+   "run": "rejects_wildcard_prefix",
+   "status": "pass"
+  },
+  {
+   "file": "tests/guards.tftest.hcl",
+   "run": "rejects_unknown_environment",
+   "status": "pass"
+  }
+ ],
+ "ansible_runs": [
+  {
+   "step": "check_before_install",
+   "ok": 10,
+   "changed": 6,
+   "failed": 0
+  },
+  {
+   "step": "first_run",
+   "ok": 12,
+   "changed": 7,
+   "failed": 0
+  },
+  {
+   "step": "second_run",
+   "ok": 11,
+   "changed": 0,
+   "failed": 0
+  },
+  {
+   "step": "check_after_install",
+   "ok": 11,
+   "changed": 0,
+   "failed": 0
+  },
+  {
+   "step": "config_change",
+   "ok": 12,
+   "changed": 2,
+   "failed": 0
+  },
+  {
+   "step": "after_change",
+   "ok": 11,
+   "changed": 0,
+   "failed": 0
+  }
+ ]
+}
